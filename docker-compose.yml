@@ -1,0 +1,21 @@
+services:
+  mongodb:
+    image: mongo:8.0
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: relomate
+      MYSQL_USER: relomate
+      MYSQL_PASSWORD: relomate
+      MYSQL_ROOT_PASSWORD: rootpassword
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+volumes:
+  mongodb_data:
+  mysql_data:
