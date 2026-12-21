@@ -121,9 +121,12 @@ shown because the dataset/API does not provide those features yet.
 The Code0 VS Code extension was used during selected development activities.
 
 ### Development activities
-
-1. [Actual task performed using Code0]
-2. [Actual task performed using Code0]
-3. [Actual task performed using Code0]
+| Development activity | What we can document |
+|---|---|
+| Backend API development | Express routes, API responses and error handling |
+| Authentication | Seeker/owner registration, login and protected routes |
+| MongoDB integration | Storing and retrieving hostel listings |
+| Frontend integration | Connecting React components to Express APIs |
+| Testing | API tests, authentication tests and debugging |
 
 For each activity, document what Code0 assisted with, what I independently verified, and the final outcome.
